@@ -2,6 +2,15 @@
   - https://hackaday.io/project/177034-spot-spotify-in-a-4th-gen-ipod-2004
   - http://rsflightronics.com/spotifypod
 
+- TODO
+  - [ ] boot slow
+  - [ ] spotify data_refresh doesn't work
+  - [ ] bt audio
+  - [ ] click wheel
+  - [ ] haptic feedback
+  - [ ] battery
+  - [ ] USB-C charge
+
 - Spotify API changed
   - newer commit
 
