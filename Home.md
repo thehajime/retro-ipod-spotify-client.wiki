@@ -15,3 +15,6 @@
 
 - vnc doesn't work
   - tightvncsever instead
+
+- Raspotify
+  - armv6 doesn't work w/ the latest release (dropped)
