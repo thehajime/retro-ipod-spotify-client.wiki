@@ -9,6 +9,7 @@
   - (ST7789V) doesn't work with the driver described
     - here is a newer version: https://qiita.com/tomofu74/items/204e2ec1ef8484ad1437
     - https://github.com/notro/panel-mipi-dbi/wiki/Displays#adafruit-st7789-minipitft-lcd-and-tft-bonnet
+    - this looks this: https://forums.raspberrypi.com/viewtopic.php?t=337019
 
 - bluetooth audio
   - pi-btaudio
