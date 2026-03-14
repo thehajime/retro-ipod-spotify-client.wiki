@@ -29,3 +29,4 @@
 
 - Raspotify
   - armv6 doesn't work w/ the latest release (dropped)
+  - found an alternative: https://github.com/devgianlu/go-librespot
