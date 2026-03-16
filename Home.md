@@ -26,6 +26,7 @@
   - [ ] sound underrun with go-librespot ? mpg123 works fine.
     - if I kill `pkill click` everything fine.
     - need to tune click code..
+    - => this has to do with the CPU usage of whole processes: reducing busy loop in `spotifypod.py` and `click` helps a lot !
 
 - vnc doesn't work
   - tightvncsever instead
