@@ -10,6 +10,7 @@
   - [ ] haptic feedback
   - [ ] battery
   - [ ] USB-C charge
+  - [ ] cut display hole to move up the position
 
 - Spotify API changed
   - newer commit
