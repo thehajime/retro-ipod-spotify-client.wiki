@@ -29,7 +29,8 @@
     - => this has to do with the CPU usage of whole processes: reducing busy loop in `spotifypod.py` and `click` helps a lot !
 
 - vnc doesn't work
-  - tightvncsever instead
+  - tightvncsever instead (for DISPLAY :1)
+  - or `x11vnc -forever -shared -display :0 -auth guess -passwd $PASSWD` for DISPLAY :0
 
 - Raspotify
   - armv6 doesn't work w/ the latest release (dropped)
