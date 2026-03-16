@@ -24,6 +24,8 @@
   - pi-btaudio
   - pipewire + bluez should the answer in 2026
   - [ ] sound underrun with go-librespot ? mpg123 works fine.
+    - if I kill `pkill click` everything fine.
+    - need to tune click code..
 
 - vnc doesn't work
   - tightvncsever instead
