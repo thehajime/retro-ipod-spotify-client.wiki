@@ -22,7 +22,8 @@
 
 - bluetooth audio
   - pi-btaudio
-  - (TBD)
+  - pipewire + bluez should the answer in 2026
+  - sound underrun with go-librespot ? mpg123 works fine.
 
 - vnc doesn't work
   - tightvncsever instead
