@@ -37,3 +37,8 @@
   - armv6 doesn't work w/ the latest release (dropped)
   - found an alternative: https://github.com/devgianlu/go-librespot
   - rust sucks, kudo for cross-compile feature of golang
+
+- slow boot
+  - disable cloud-init (save 30 secs)
+  - disable netplan generate (didn't improve any)
+  - 
