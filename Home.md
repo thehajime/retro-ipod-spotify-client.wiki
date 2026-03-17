@@ -4,13 +4,15 @@
 
 - TODO
   - [ ] boot slow
-  - [ ] spotify data_refresh doesn't work
-  - [ ] bt audio
+  - [x] spotify data_refresh doesn't work
+  - [x] bt audio
+  - [ ] bt config via UI
   - [ ] click wheel
   - [ ] haptic feedback
   - [ ] battery
   - [ ] USB-C charge
   - [ ] cut display hole to move up the position
+  - [ ] power switch
 
 - Spotify API changed
   - newer commit
@@ -24,7 +26,7 @@
 - bluetooth audio
   - pi-btaudio
   - pipewire + bluez should the answer in 2026
-  - [ ] sound underrun with go-librespot ? mpg123 works fine.
+  - [x] sound underrun with go-librespot ? mpg123 works fine.
     - if I kill `pkill click` everything fine.
     - need to tune click code..
     - => this has to do with the CPU usage of whole processes: reducing busy loop in `spotifypod.py` and `click` helps a lot !
